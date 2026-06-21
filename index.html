@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ไปส่องไทเป · Taiwan 2026</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Karla:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="appwrap">
+    <header class="app-hd">
+      <img src="assets/logo.png" alt="Milk Tea Alliance logo" class="applogo">
+      <div>
+        <h1 id="appTitle">ไปส่องไทเป<span class="sticker-sparkle">✨</span></h1>
+        <p id="appSub">Taiwan · 25–29 Jul 2026</p>
+      </div>
+    </header>
+
+    <nav class="tabs" id="tabs"></nav>
+
+    <main>
+      <p class="datecap" id="dateCap"></p>
+      <div class="fit" id="fit"></div>
+
+      <p class="maphd"><span class="dot"></span>🗺️ แผนที่เส้นทางวันนี้</p>
+      <div id="map" class="mapbox"></div>
+
+      <div class="tl" id="timeline"></div>
+    </main>
+
+    <footer class="appfoot">
+      <p>ทำด้วย <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a> + <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></p>
+    </footer>
+  </div>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
