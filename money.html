@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เงินกองกลาง · ไปส่องไทเป</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Karla:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="money.css">
+</head>
+<body>
+  <div class="appwrap">
+    <header class="app-hd">
+      <img src="assets/logo.png" alt="Milk Tea Alliance logo" class="applogo">
+      <div>
+        <h1>เงินกองกลาง<span class="sticker-sparkle">🧋</span></h1>
+        <p id="dayDateLabel">Taiwan · 25–29 Jul 2026</p>
+      </div>
+      <div class="hd-actions">
+        <button id="settingsBtn" class="iconbtn" type="button">⚙️</button>
+      </div>
+    </header>
+
+    <!-- ============ SETTINGS PANEL ============ -->
+    <section id="settingsPanel" class="settings-panel hidden">
+      <h2>ตั้งค่าทริป</h2>
+      <div class="settings-grid">
+        <div class="field">
+          <label for="rateInput">อัตราแลกเปลี่ยน (1 TWD = กี่ THB)</label>
+          <input type="number" id="rateInput" step="0.01" placeholder="เช่น 1.10">
+        </div>
+        <div class="field">
+          <label for="flightInput">ค่าตั๋วเครื่องบินไป-กลับ (THB)</label>
+          <input type="number" id="flightInput" step="0.01" placeholder="เช่น 68184">
+        </div>
+        <div class="field">
+          <label for="hotelInput">ค่าที่พักรวม (THB)</label>
+          <input type="number" id="hotelInput" step="0.01" placeholder="เช่น 18780.83">
+        </div>
+      </div>
+      <button id="saveSettingsBtn" class="btn btn-primary btn-sm" type="button" style="margin-top:10px;">บันทึกการตั้งค่า</button>
+
+      <h3>รายชื่อผู้เข้าร่วม</h3>
+      <form id="participantForm" class="inline-form">
+        <input type="text" id="participantName" placeholder="พิมพ์ชื่อเพื่อน…" required>
+        <button type="submit" class="btn btn-primary btn-sm">+ เพิ่ม</button>
+      </form>
+      <ul id="participantList" class="chip-list"></ul>
+
+      <p style="font-size:11px;color:var(--sub);margin-top:14px;">
+        🔒 การลบข้อมูล (รายจ่าย / คนสมทบ / ชื่อคน) ต้องใส่รหัสผ่านทุกครั้ง
+      </p>
+    </section>
+
+    <nav class="tabs" id="dayTabs"></nav>
+
+    <main>
+      <div class="money-stats">
+        <div class="stat-box wide">
+          <p id="potLabel">เก็บกองกลางสะสม</p>
+          <p id="potValue">$0</p>
+        </div>
+        <div class="stat-box accent">
+          <p>ใช้จ่ายวันนี้</p>
+          <p id="spentValue">$0</p>
+        </div>
+        <div class="stat-box good">
+          <p>คงเหลือสะสม</p>
+          <p id="remainValue">$0</p>
+        </div>
+      </div>
+
+      <div class="money-card">
+        <button id="addContribBtn" class="btn btn-outline btn-block" type="button">+ มีคนสมทบกองกลางเพิ่ม</button>
+        <form id="contribForm" class="add-form hidden" style="margin-top:10px;">
+          <div class="field">
+            <label>ชื่อ</label>
+            <select id="contribName" required></select>
+          </div>
+          <div class="field">
+            <label>จำนวน (TWD)</label>
+            <input type="number" id="contribAmount" step="1" min="0" required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-sm">บันทึก</button>
+        </form>
+      </div>
+
+      <div class="money-card">
+        <p class="section-heading">🧾 บันทึกรายจ่ายวันนี้</p>
+        <table class="moneytable">
+          <thead><tr><th>รายการ</th><th class="num">TWD</th><th></th></tr></thead>
+          <tbody id="expenseBody"></tbody>
+        </table>
+        <form id="expenseForm" class="add-form">
+          <div class="field" style="flex:2;">
+            <label>รายการ</label>
+            <input type="text" id="expenseDesc" placeholder="เช่น ค่ารถ Uber" required>
+          </div>
+          <div class="field">
+            <label>จำนวน (TWD)</label>
+            <input type="number" id="expenseAmount" step="1" min="0" required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-sm">+ เพิ่ม</button>
+        </form>
+      </div>
+
+      <div class="export-row">
+        <a href="report.html" class="btn btn-ghost btn-sm">📄 ดูรายงานสรุปทั้งทริป</a>
+      </div>
+    </main>
+
+    <footer class="appfoot">
+      <p id="syncStatus">กำลังเชื่อมต่อ…</p>
+    </footer>
+  </div>
+
+<script src="data.js"></script>
+<script type="module" src="money.js"></script>
+</body>
+</html>

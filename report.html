@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>รายงานสรุปทริป · ไปส่องไทเป</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Karla:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="money.css">
+</head>
+<body>
+  <div class="appwrap">
+    <header class="app-hd">
+      <img src="assets/logo.png" alt="Milk Tea Alliance logo" class="applogo">
+      <div>
+        <h1>รายงานสรุปทริป<span class="sticker-sparkle">📊</span></h1>
+        <p>ไปส่องไทเป · 25–29 Jul 2026</p>
+      </div>
+    </header>
+
+    <a href="money.html" class="backlink">← กลับหน้าเงินกองกลาง</a>
+
+    <main>
+      <section class="money-card">
+        <p class="section-heading">แผนเที่ยวโดยสรุป</p>
+        <div id="itinerarySummary"></div>
+      </section>
+
+      <section class="money-card">
+        <p class="section-heading">ค่าใช้จ่ายคงที่ (THB)</p>
+        <table class="moneytable">
+          <tbody>
+            <tr><td>ค่าตั๋วเครื่องบินไป-กลับ</td><td class="num" id="flightTHBout">฿0</td></tr>
+            <tr><td>ค่าที่พัก</td><td class="num" id="hotelTHBout">฿0</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="money-card">
+        <p class="section-heading">① สมทบกองกลางรายวัน (TWD)</p>
+        <div style="overflow-x:auto;">
+          <table class="moneytable" id="contribMatrix"></table>
+        </div>
+      </section>
+
+      <section class="money-card">
+        <p class="section-heading">② รายจ่ายแยกแต่ละวัน (TWD)</p>
+        <div id="expenseByDay"></div>
+      </section>
+
+      <section class="money-card">
+        <p class="section-heading">③ สรุปเงินคืนแต่ละคน</p>
+        <table class="moneytable" id="settlementTable"></table>
+      </section>
+
+      <div class="grand-box" id="grandBox"></div>
+
+      <div class="export-row">
+        <button id="exportBtn" class="btn btn-primary btn-sm" type="button">🖨️ Export PDF (แปลงเป็น THB)</button>
+      </div>
+    </main>
+
+    <footer class="appfoot">
+      <p id="syncStatus">กำลังเชื่อมต่อ…</p>
+    </footer>
+  </div>
+
+<script src="data.js"></script>
+<script type="module" src="report.js"></script>
+</body>
+</html>
