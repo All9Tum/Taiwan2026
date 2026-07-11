@@ -7,14 +7,14 @@ const TRIP = {
       outfit: "เสื้อบาง กางเกงสบาย รองเท้าผ้าใบ เดินวัด+ตลาดเยอะ",
       stops: [
         { time: "08:00", name: "Sihai Soy Milk", lat: 25.0504, lng: 121.5198, comment: "นมถั่วเหลืองร้อน+ปาท่องโก๋ เปิดทริปแบบคนไทเป", tags: [] },
-        { time: "09:00", name: "Lungshan Temple", lat: 25.0373, lng: 121.4999, comment: "แสงเช้าทะลุควันธูป บรรยากาศขลังที่สุดของวัน", tags: ["photo"], photo: "https://upload.wikimedia.org/wikipedia/commons/8/8d/2012-07-04_Bangka_Lungshan_Temple.jpg", credit: "Wikimedia Commons" },
+        { time: "09:00", name: "Longshan Temple", lat: 25.0373, lng: 121.4999, comment: "แสงเช้าทะลุควันธูป บรรยากาศขลังที่สุดของวัน", tags: ["photo"], photo: "https://upload.wikimedia.org/wikipedia/commons/8/8d/2012-07-04_Bangka_Lungshan_Temple.jpg", credit: "Wikimedia Commons" },
         { time: "10:00", name: "Bopiliao Historical Block", lat: 25.0368, lng: 121.5022, comment: "ตึกแดงสมัยชิง มุมฟิล์มวินเทจ คนน้อย", tags: ["photo"] },
         { time: "11:00", name: "Taipei Tianhou Temple", lat: 25.0428, lng: 121.5063, comment: "วัดเล็กกลางย่าน เงียบกว่า Lungshan", tags: [] },
         { time: "11:30", name: "Wan Nian Building", lat: 25.0435, lng: 121.5059, comment: "ตึกของเล่นวินเทจ ป้ายนีออนเก๋ ของสะสมเพียบ", tags: ["photo"] },
         { time: "13:00", name: "Mammy Pancake", lat: 25.0427, lng: 121.5080, comment: "ขนมปังไข่ฮ่องกง กรอบนอกนุ่มใน", tags: [] },
         { time: "14:00", name: "เช็กอิน Airbnb", lat: 25.0428, lng: 121.5071, comment: "วางกระเป๋า พักก่อนออกรอบเย็น", tags: [] },
         { time: "18:00", name: "50 Lan", lat: 25.0418, lng: 121.5071, comment: "ชาไข่มุกต้นกำเนิด ราคาเบาๆ", tags: [] },
-        { time: "19:30", name: "Chin Hua Jiao Hotpot", lat: 25.0436, lng: 121.5575, comment: "ชาบูดังของย่าน Da'an จองล่วงหน้า ห่างจาก Ximen ~20 นาที", tags: ["must"] }
+        { time: "19:30", name: "New Mala Hot Pot", lat: 25.0436, lng: 121.5575, comment: "ชาบูสไตล์ไต้หวัน · อยู่ย่าน Ximen · จองล่วงหน้า!", tags: ["must"] }
       ]
     },
     {
