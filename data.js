@@ -25,7 +25,7 @@ const TRIP = {
         { time: "09:00", name: "Dihua Old Street", lat: 25.0581, lng: 121.5098, comment: "ตึกแถวพาสเทลสไตล์ญี่ปุ่น สาย retro ห้ามพลาด", tags: ["photo"], photo: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Buildings_along_Dihua_Street_07.23_(2).jpg", credit: "Wikimedia Commons" },
         { time: "09:45", name: "Xiahai City God Temple", lat: 25.0556, lng: 121.5102, comment: "วัดเทพจับคู่ คนมาขอพรความรัก เล็กแต่หนาแน่น", tags: [] },
         { time: "11:00", name: "National Palace Museum", lat: 25.1024, lng: 121.5485, comment: "หยกผักกาดของจริงอยู่ที่นี่ ไม่ใช่ที่ CKS", tags: ["must"], photo: "https://upload.wikimedia.org/wikipedia/commons/b/b4/NationalPalace_MuseumFrontView.jpg", credit: "Wikimedia Commons" },
-        { time: "13:05", name: "Dim Dim Sum", lat: 25.0474, lng: 121.5167, comment: "ติ่มซำในสถานี ไม่ต้องเดินไกล รอไม่นาน", tags: [] },
+        { time: "13:05", name: "Hang Zhou Xiao Long Bao (Da'an)", lat: 25.0474, lng: 121.5167, comment: "ติ่มซำแสนอร่อย ไม่ต้องเดินไกล รอไม่นาน", tags: [] },
         { time: "14:15", name: "CKS Memorial Hall", lat: 25.0355, lng: 121.5202, comment: "ตึกขาวหลังคาฟ้า ถ่ายจากมุมล่างสวยที่สุด", tags: ["photo"], photo: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chiang_Kai-shek_memorial_amk.jpg", credit: "Wikimedia Commons (Featured Picture)" },
         { time: "15:15", name: "National Taiwan Museum", lat: 25.0428, lng: 121.5151, comment: "ไดโนเสาร์+ประวัติศาสตร์ ติดกับ CKS เดินถึง", tags: [] },
         { time: "16:30", name: "Summer Savage", lat: 25.0612, lng: 121.5326, comment: "บาร์กาแฟยืนชิค ปิดเร็ววันอาทิตย์ 17:00", tags: [] },
